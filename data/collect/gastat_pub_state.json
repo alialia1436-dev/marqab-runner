@@ -56,6 +56,13 @@
 "status": "downloaded",
 "t": 1734112535201
 },
+"/documents/20117/2435259/Umrah+Statistics+Q2+2026-EN.xlsx/484cd663-7a8c-f9c0-9809-509dff41d422": {
+"at": "2026-11-29",
+"path": "raw/history/gastat_pub/umrah/2026-11-29/Umrah Statistics Q2 2026-EN.xlsx",
+"size": 877470,
+"status": "downloaded",
+"t": 1795927132743
+},
 "/documents/20117/2435259/Umrah_Statistics_2022_En.xlsx_fixed_2467725/e1b17454-23fa-9502-2221-f117adb63510": {
 "at": "2026-09-30",
 "path": "raw/history/gastat_pub/umrah/2024-12-13/Umrah_Statistics_2022_En.xlsx",
@@ -923,16 +930,6 @@
 "runs": [
 {
 "added": 0,
-"date": "2026-10-30",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
-{
-"added": 0,
 "date": "2026-10-31",
 "failed": 0,
 "full_discover": false,
@@ -1218,6 +1215,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 1,
+"date": "2026-11-29",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.9,
 "mode": "update",
 "skipped_size": 0
 }
