@@ -720,6 +720,13 @@
 "status": "downloaded",
 "t": 1787809782391
 },
+"/documents/20117/2435267/ft_2018_m05_may.xlsx/87f4522b-24ae-89c3-830a-dabbb63c6219": {
+"at": "2026-12-01",
+"path": "raw/history/gastat_pub/international_trade_for_goods/2026-12-01/ft_2018_m05_may.xlsx",
+"size": 284028,
+"status": "downloaded",
+"t": 1795516274279
+},
 "/documents/20117/2435267/services_activities_during_2024_%281%29.xlsx_fixed_10243666/267f84ab-a00f-0abd-2323-95b822675571": {
 "at": "2026-09-29",
 "path": "raw/history/gastat_pub/structural_business/2026-09-29/services_activities_during_2024_(1).xlsx",
@@ -954,19 +961,9 @@
 "tries": 1
 }
 },
-"last_discover": "2026-11-24",
+"last_discover": "2026-12-01",
 "normalize_pending": [],
 "runs": [
-{
-"added": 2,
-"date": "2026-11-01",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.6,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 0,
 "date": "2026-11-02",
@@ -1254,6 +1251,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 1.1,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 1,
+"date": "2026-12-01",
+"failed": 0,
+"full_discover": true,
+"listing_failures": 0,
+"mb": 0.3,
 "mode": "update",
 "skipped_size": 0
 }
