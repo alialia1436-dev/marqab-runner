@@ -1,0 +1,39 @@
+# عدادات وزارة العدل: لقطة يومية من واجهة البوابة المفتوحة (moj.gov.sa، robots يسمح).
+# نُقلت إلى هذا المستودع العام 2 ديسمبر 2026 (22 جمادى الآخرة 1448) لأن اللقطة كانت تعتمد على جلسة Claude
+# يومية وفرع يُدمج كل 3 أيام، فضاع يوم 28 نوفمبر وتأخر السجل وفتح بلاغ #53. هنا دقائق Actions مجانية، ولا أسرار.
+# المصدر لا يحفظ تاريخًا: كل يوم لا نلتقطه يضيع، لذلك تشغيلتان (الثانية تكتب فقط إن تغيّرت اللقطة).
+# المستودع الخاص (marqab) ينسخ الملفين يوميًا في فحص الجمع (collect-check).
+name: collect-moj
+on:
+  schedule:
+    - cron: '47 17 * * *'   # 20:47 الرياض
+    - cron: '41 20 * * *'   # 23:41 الرياض (احتياط إن فشلت الأولى)
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/collect-moj.yml', 'scripts/collect_moj_counters.py']
+permissions:
+  contents: write
+concurrency:
+  group: collect-moj
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install requests
+      - name: snapshot
+        run: timeout 300 python3 scripts/collect_moj_counters.py
+      - name: commit
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "marqab-data"; git config user.email "cc@datapulseactive.com"
+          git add clean/history/moj_counters_snapshots.csv data/collect/moj_counters_state.json
+          if git diff --cached --quiet; then echo "no new snapshot"; exit 0; fi
+          git commit -m "بيانات: عدادات وزارة العدل $(date -u +%F) [skip deploy]"
+          for i in 1 2 3; do git pull --no-edit --rebase origin main && git push origin main && exit 0; sleep 15; done
+          exit 1
