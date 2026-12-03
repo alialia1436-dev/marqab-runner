@@ -12,6 +12,22 @@
 
 Raw, unmodified copies of files published by the General Authority for Statistics (GASTAT), Saudi Arabia, collected daily. Source: GASTAT (official). Reuse under the [GASTAT Use Policy](https://www.stats.gov.sa/en/use-policy). Not affiliated with or endorsed by GASTAT. Scripts © 2026 DataPulse, all rights reserved.
 
+## أين تُعرض هذه البيانات مقروءة / Where this data is shown
+
+الملفات هنا خام. الأرقام نفسها مرتبة ومشروحة بمصدرها الرسمي في [نبض البيانات](https://datapulseactive.com/) (DataPulse Saudi):
+
+| الموضوع | الصفحة |
+|---|---|
+| السكان بالمنطقة والمدينة / Population by region | [datapulseactive.com/data/gastat/population/](https://datapulseactive.com/data/gastat/population/) |
+| الأسعار والتضخم / Prices & CPI | [datapulseactive.com/data/prices/](https://datapulseactive.com/data/prices/) |
+| سوق العمل والرواتب / Labour & salaries | [datapulseactive.com/data/labor/](https://datapulseactive.com/data/labor/) |
+| الإسكان / Housing | [datapulseactive.com/data/housing/](https://datapulseactive.com/data/housing/) |
+| التجارة / Trade | [datapulseactive.com/data/trade/](https://datapulseactive.com/data/trade/) |
+| السياحة / Tourism | [datapulseactive.com/data/tourism/](https://datapulseactive.com/data/tourism/) |
+| الطاقة / Energy | [datapulseactive.com/data/energy/](https://datapulseactive.com/data/energy/) |
+| الاقتصاد الكلي / Macro | [datapulseactive.com/data/macro/](https://datapulseactive.com/data/macro/) |
+| طريقة العمل / Methodology | [datapulseactive.com/methodology/gastat/](https://datapulseactive.com/methodology/gastat/) |
+
 ---
 
 ## مراقب الموقع (site-watch)
