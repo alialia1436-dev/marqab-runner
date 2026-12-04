@@ -608,6 +608,13 @@
 "status": "dup",
 "t": 1793251903778
 },
+"/documents/20117/2435267/Non-profit+Tables-+2025-AR-EN+%281%29.xlsx/0a132a07-a134-94eb-41dc-4c5268f11cf4": {
+"at": "2026-12-04",
+"path": "raw/history/gastat_pub/non_profit_organizations/2026-12-04/Non-profit Tables- 2025-AR-EN (1).xlsx",
+"size": 189180,
+"status": "downloaded",
+"t": 1796207821125
+},
 "/documents/20117/2435267/PPI+Aug+2026+AR-EN.xlsx/e182ab2c-ae51-d97f-4cee-dcf2fc22713f": {
 "at": "2026-10-16",
 "path": "raw/history/gastat_pub/producer_price/2026-10-16/PPI Aug 2026 AR-EN.xlsx",
@@ -760,12 +767,26 @@
 "status": "downloaded",
 "t": 1776326662848
 },
+"/documents/20117/2435273/Culture+and+entertainment+statistics+for+2023+EN.xlsx/52441b87-9153-9c5c-d981-8917894ae372": {
+"at": "2026-12-04",
+"path": "raw/history/gastat_pub/culture_and_entertainment/2026-12-04/Culture and entertainment statistics for 2023 EN.xlsx",
+"size": 174845,
+"status": "downloaded",
+"t": 1796288120840
+},
 "/documents/20117/2435273/ECD+EN+%281%29.xlsx/b2963484-9785-d580-9f8c-a4c4dea415c6": {
 "at": "2026-10-27",
 "path": "raw/history/gastat_pub/early_childhood_development_and_child_well_being/2026-10-27/ECD EN (1).xlsx",
 "size": 100787,
 "status": "downloaded",
 "t": 1793020097080
+},
+"/documents/20117/2435273/Household+Culture+and+Entertainment+Statistics+2025+-AR-EN+%281%29.xlsx/60cb3173-57d4-fa5f-a4a3-45ee8dd53fd7": {
+"at": "2026-12-04",
+"path": "raw/history/gastat_pub/culture_and_entertainment/2026-12-04/Household Culture and Entertainment Statistics 2025 -AR-EN (1).xlsx",
+"size": 334740,
+"status": "downloaded",
+"t": 1796288227610
 },
 "/documents/20117/2435273/Housing_Statistics_Publication_2025-EN.pdf_fixed_14560729/b4860532-e213-cc17-4a20-878c989d1a5d": {
 "at": "2026-09-29",
@@ -964,16 +985,6 @@
 "last_discover": "2026-12-01",
 "normalize_pending": [],
 "runs": [
-{
-"added": 0,
-"date": "2026-11-03",
-"failed": 0,
-"full_discover": true,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 0,
 "date": "2026-11-04",
@@ -1261,6 +1272,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 3,
+"date": "2026-12-04",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.7,
 "mode": "update",
 "skipped_size": 0
 }
