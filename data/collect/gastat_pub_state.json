@@ -986,16 +986,6 @@
 "normalize_pending": [],
 "runs": [
 {
-"added": 1,
-"date": "2026-11-05",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.8,
-"mode": "update",
-"skipped_size": 0
-},
-{
 "added": 0,
 "date": "2026-11-06",
 "failed": 0,
@@ -1278,6 +1268,16 @@
 {
 "added": 0,
 "date": "2026-12-05",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 0,
+"date": "2026-12-06",
 "failed": 0,
 "full_discover": false,
 "listing_failures": 0,
