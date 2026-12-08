@@ -185,6 +185,13 @@
 "status": "downloaded",
 "t": 1794210457707
 },
+"/documents/20117/2435267/Annual+National+Accounts+Publication+2025_EN+%281%29.xlsx/8e2bd0d8-fbe6-6c9f-f002-510b7e79735f": {
+"at": "2026-12-08",
+"path": "raw/history/gastat_pub/gross_domestic_product/2026-12-08/Annual National Accounts Publication 2025_EN (1).xlsx",
+"size": 1030973,
+"status": "downloaded",
+"t": 1796705122818
+},
 "/documents/20117/2435267/Annual+foreign+direct+investment+2025+AR-EN+%281%29.xlsx/48fcac4a-c1b1-dfff-7e7c-56928c9c3b20": {
 "at": "2026-10-16",
 "path": "raw/history/gastat_pub/foreign_direct_investment/2026-10-16/Annual foreign direct investment 2025 AR-EN (1).xlsx",
@@ -457,6 +464,13 @@
 "status": "downloaded",
 "t": 1788844506153
 },
+"/documents/20117/2435267/GDP_Q3_2026_EN+%281%29.xlsx/5c3e4aa6-4607-1601-4d43-34da3fae4623": {
+"at": "2026-12-08",
+"path": "raw/history/gastat_pub/gross_domestic_product/2026-12-08/GDP_Q3_2026_EN (1).xlsx",
+"size": 1190271,
+"status": "downloaded",
+"t": 1796704925752
+},
 "/documents/20117/2435267/Housing_Statistics_Bulletin_2025.xlsx_fixed_14560619/8fdd540e-0a99-25a0-2a16-6442916fb5b8": {
 "at": "2026-09-29",
 "path": "raw/history/gastat_pub/housing_statistics/2026-09-29/Housing_Statistics_Bulletin_2025.xlsx",
@@ -681,6 +695,20 @@
 "size": 414186,
 "status": "downloaded",
 "t": 1795296165555
+},
+"/documents/20117/2435267/SUT+and+IO+By+Divisions+-+EN.xlsx/5c8d1144-48e2-81fa-407b-dc364ad36345": {
+"at": "2026-12-08",
+"path": "raw/history/gastat_pub/supply_and_use_tables_and_input_output_tables/2026-12-08/SUT and IO By Divisions - EN.xlsx",
+"size": 2836615,
+"status": "downloaded",
+"t": 1796620198986
+},
+"/documents/20117/2435267/SUT+and+IO+By+Sections+-+EN.xlsx/f4306817-6f2e-5062-2d32-f0c6a58bc470": {
+"at": "2026-12-08",
+"path": "raw/history/gastat_pub/supply_and_use_tables_and_input_output_tables/2026-12-08/SUT and IO By Sections - EN.xlsx",
+"size": 503624,
+"status": "downloaded",
+"t": 1796620660566
 },
 "/documents/20117/2435267/Services_Activities_during_2024_EN_%281%29.pdf_fixed_10298454/0ed6b19d-f48f-390c-08e4-7fcf1692e74a": {
 "at": "2026-09-29",
@@ -982,19 +1010,9 @@
 "tries": 1
 }
 },
-"last_discover": "2026-12-01",
+"last_discover": "2026-12-08",
 "normalize_pending": [],
 "runs": [
-{
-"added": 0,
-"date": "2026-11-07",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 0,
 "date": "2026-11-08",
@@ -1282,6 +1300,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 4,
+"date": "2026-12-08",
+"failed": 0,
+"full_discover": true,
+"listing_failures": 0,
+"mb": 5.6,
 "mode": "update",
 "skipped_size": 0
 }
