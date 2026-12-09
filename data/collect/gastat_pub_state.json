@@ -226,6 +226,13 @@
 "status": "downloaded",
 "t": 1794130311269
 },
+"/documents/20117/2435267/Business+Confidence+Index+AR_EN+%286%29.xlsx/e6f45c80-08cc-f77a-a805-e401bae64516": {
+"at": "2026-12-09",
+"path": "raw/history/gastat_pub/business_confidence_index/2026-12-09/Business Confidence Index AR_EN (6).xlsx",
+"size": 154115,
+"status": "downloaded",
+"t": 1796717366093
+},
 "/documents/20117/2435267/Business+Confidence+Index+AR_EN.xlsx/120f4960-948b-8843-83d8-0897aec3fbda": {
 "at": "2026-09-30",
 "path": "raw/history/gastat_pub/business_confidence_index/2026-07-08/Business Confidence Index AR_EN.xlsx",
@@ -1002,6 +1009,13 @@
 "status": "downloaded",
 "t": 1772700485457
 },
+"/documents/20117/2435281/Warehousing+and+Logistics+Statistics+2025+EN+%281%29.xlsx/dbc14469-ca64-664e-e777-647931ad6527": {
+"at": "2026-12-09",
+"path": "raw/history/gastat_pub/warehousing_and_logistics/2026-12-09/Warehousing and Logistics Statistics 2025 EN (1).xlsx",
+"size": 348813,
+"status": "downloaded",
+"t": 1796792312990
+},
 "https://tableau.stats.gov.sa/views/TA12-PopulationbyGenderbyRegionGovernorateCityandNationality_17298111314390/PopulationbyGenderbyRegionGovernorateCityandNationalityCSV.csv": {
 "at": "2026-11-30",
 "error": "https://tableau.stats.gov.sa/views/TA12-PopulationbyGenderbyRegionGovernorateCityandNationality_17298111314390/PopulationbyGenderbyRegionGovernorateCityandNationalityCSV.csv: Remote end closed connect",
@@ -1013,16 +1027,6 @@
 "last_discover": "2026-12-08",
 "normalize_pending": [],
 "runs": [
-{
-"added": 0,
-"date": "2026-11-08",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 6,
 "date": "2026-11-09",
@@ -1310,6 +1314,16 @@
 "full_discover": true,
 "listing_failures": 0,
 "mb": 5.6,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 2,
+"date": "2026-12-09",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.5,
 "mode": "update",
 "skipped_size": 0
 }
