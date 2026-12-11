@@ -26,8 +26,19 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install requests
+      # 11 ديسمبر 2026 (2 رجب 1448): موقع الوزارة يتعذّر الوصول له أحيانًا من خوادم GitHub (Network is unreachable)،
+      # فكان فشل تشغيل واحد يرسل لعلي بريد «All jobs have failed» مع أن التشغيل الاحتياطي يلتقط اليوم نفسه.
+      # الحين: الفشل تحذير فقط ما دام آخر لقطة ناجحة قبل أقل من 30 ساعة، وبعدها أحمر (وبريد) لأن يومًا كاملًا ضاع.
+      # الفشل مسجّل في moj_counters_state.json، وفحص الجمع في marqab يقرأه كالعادة.
       - name: snapshot
-        run: timeout 300 python3 scripts/collect_moj_counters.py
+        run: |
+          if timeout 300 python3 scripts/collect_moj_counters.py; then exit 0; fi
+          h=$(python3 -c "
+          import json,datetime as d
+          s=json.load(open('data/collect/moj_counters_state.json'))['jobs']['snapshot']['last_success']
+          print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(s)).total_seconds()//3600))" 2>/dev/null || echo 999)
+          if [ "${h:-999}" -lt 30 ]; then echo "::warning::تعذّرت لقطة عدادات وزارة العدل هذه المرة (آخر لقطة ناجحة قبل $h ساعة) — التشغيل التالي يعيد المحاولة"; exit 0; fi
+          echo "::error::لا لقطة ناجحة لعدادات وزارة العدل منذ $h ساعة"; exit 1
       - name: commit
         if: always() && github.ref == 'refs/heads/main'
         run: |
