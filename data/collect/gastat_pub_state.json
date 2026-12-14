@@ -199,6 +199,13 @@
 "status": "downloaded",
 "t": 1796840560138
 },
+"/documents/20117/2435267/Annual+National+Accounts+Publication+2025_EN+%283%29.xlsx/c97f8f40-6694-304a-1fe6-913fbadc7e75": {
+"at": "2026-12-14",
+"path": "raw/history/gastat_pub/gross_domestic_product/2026-12-14/Annual National Accounts Publication 2025_EN (3).xlsx",
+"size": 1143996,
+"status": "downloaded",
+"t": 1797237344992
+},
 "/documents/20117/2435267/Annual+foreign+direct+investment+2025+AR-EN+%281%29.xlsx/48fcac4a-c1b1-dfff-7e7c-56928c9c3b20": {
 "at": "2026-10-16",
 "path": "raw/history/gastat_pub/foreign_direct_investment/2026-10-16/Annual foreign direct investment 2025 AR-EN (1).xlsx",
@@ -912,6 +919,13 @@
 "status": "downloaded",
 "t": 1795433701099
 },
+"/documents/20117/2435281/Food+Security+Statistics+2025+EN+%281%29.xlsx/09aece73-40dc-2238-ca72-985195f0f05f": {
+"at": "2026-12-14",
+"path": "raw/history/gastat_pub/food_security/2026-12-14/Food Security Statistics 2025 EN (1).xlsx",
+"size": 449150,
+"status": "downloaded",
+"t": 1797226820932
+},
 "/documents/20117/2435281/Livestock+Statistics+2025+EN.xlsx/b7d5e41f-546c-0004-2f27-849c50ed6324": {
 "at": "2026-11-16",
 "path": "raw/history/gastat_pub/livestock/2026-11-16/Livestock Statistics 2025 EN.xlsx",
@@ -1041,16 +1055,6 @@
 "last_discover": "2026-12-08",
 "normalize_pending": [],
 "runs": [
-{
-"added": 0,
-"date": "2026-11-13",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 0,
 "date": "2026-11-14",
@@ -1338,6 +1342,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 2,
+"date": "2026-12-14",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 1.6,
 "mode": "update",
 "skipped_size": 0
 }
