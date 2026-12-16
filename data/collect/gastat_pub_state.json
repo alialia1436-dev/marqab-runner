@@ -77,6 +77,13 @@
 "status": "downloaded",
 "t": 1734111884146
 },
+"/documents/20117/2435259/WPI_Tables_Nov++2026-AR-EN.xlsx/b1b25760-ed56-b085-ab38-73c9099e3a85": {
+"at": "2026-12-16",
+"path": "raw/history/gastat_pub/wholesale_prices/2026-12-16/WPI_Tables_Nov  2026-AR-EN.xlsx",
+"size": 1387800,
+"status": "downloaded",
+"t": 1797140419294
+},
 "/documents/20117/2435259/WR+T.+Q2+2026+EN.pdf/93f52ddc-3fce-dbda-ff1c-45425f3ccb81": {
 "at": "2026-09-29",
 "path": "raw/history/gastat_pub/wholesale_retail_trade/2026-09-29/WR T. Q2 2026 EN.pdf",
@@ -177,6 +184,13 @@
 "path": "raw/history/gastat_pub/average_prices/2026-09-29/APGSTables-Aug2026 AR-EN (1).xlsx",
 "status": "downloaded",
 "t": 1789447876013
+},
+"/documents/20117/2435267/APGSTables-Nov2026-AR-EN+%281%29.xlsx/0666516f-4246-442e-5aa6-ba655b5eaa66": {
+"at": "2026-12-16",
+"path": "raw/history/gastat_pub/average_prices/2026-12-16/APGSTables-Nov2026-AR-EN (1).xlsx",
+"size": 191941,
+"status": "downloaded",
+"t": 1797223985723
 },
 "/documents/20117/2435267/APGSTables-Oct2026-AR-EN+%282%29.xlsx/5f7ecf43-d795-696e-c356-f83494cff0ee": {
 "at": "2026-11-15",
@@ -439,6 +453,13 @@
 "status": "downloaded",
 "t": 1789447465566
 },
+"/documents/20117/2435267/CPI+Tables-Nov+2026-AR-EN+%281%29.xlsx/ec40d9d5-bd56-717f-a1f8-cb41a7b79509": {
+"at": "2026-12-16",
+"path": "raw/history/gastat_pub/cpi_tables/2026-12-16/CPI Tables-Nov 2026-AR-EN (1).xlsx",
+"size": 1541174,
+"status": "downloaded",
+"t": 1797140114344
+},
 "/documents/20117/2435267/CPI+Tables-Oct+2026-AR-EN+%281%29.xlsx/98fd3575-4508-bd3d-1a49-f6d0c369d98d": {
 "at": "2026-11-15",
 "path": "raw/history/gastat_pub/cpi_tables/2026-11-15/CPI Tables-Oct 2026-AR-EN (1).xlsx",
@@ -663,6 +684,13 @@
 "size": 243239,
 "status": "downloaded",
 "t": 1791967709168
+},
+"/documents/20117/2435267/PPI+Oct+2026+AR-EN.xlsx/ef67f6cf-0cc5-24a5-bd69-520cd107c6eb": {
+"at": "2026-12-16",
+"path": "raw/history/gastat_pub/producer_price/2026-12-16/PPI Oct 2026 AR-EN.xlsx",
+"size": 243876,
+"status": "downloaded",
+"t": 1797140799305
 },
 "/documents/20117/2435267/PPI+Sep+2026+AR-EN+%281%29.xlsx/c31a8648-dfa7-306d-3017-5bec13e4d582": {
 "at": "2026-11-16",
@@ -1052,19 +1080,9 @@
 "tries": 1
 }
 },
-"last_discover": "2026-12-08",
+"last_discover": "2026-12-16",
 "normalize_pending": [],
 "runs": [
-{
-"added": 0,
-"date": "2026-11-14",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 4,
 "date": "2026-11-15",
@@ -1352,6 +1370,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 1.6,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 4,
+"date": "2026-12-16",
+"failed": 0,
+"full_discover": true,
+"listing_failures": 0,
+"mb": 3.4,
 "mode": "update",
 "skipped_size": 0
 }
