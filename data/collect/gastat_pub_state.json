@@ -1084,16 +1084,6 @@
 "normalize_pending": [],
 "runs": [
 {
-"added": 4,
-"date": "2026-11-15",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 3.6,
-"mode": "update",
-"skipped_size": 0
-},
-{
 "added": 3,
 "date": "2026-11-16",
 "failed": 0,
@@ -1380,6 +1370,16 @@
 "full_discover": true,
 "listing_failures": 0,
 "mb": 3.4,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 0,
+"date": "2026-12-16",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.0,
 "mode": "update",
 "skipped_size": 0
 }
