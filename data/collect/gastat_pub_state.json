@@ -947,6 +947,13 @@
 "status": "downloaded",
 "t": 1795433701099
 },
+"/documents/20117/2435281/Energy+Efficiency+Statistics+2025+EN+%285%29.xlsx/1582e9e9-9f68-67ac-ba87-e08655612cfe": {
+"at": "2026-12-17",
+"path": "raw/history/gastat_pub/energy_efficiency/2026-12-17/Energy Efficiency Statistics 2025 EN (5).xlsx",
+"size": 204291,
+"status": "downloaded",
+"t": 1797484125867
+},
 "/documents/20117/2435281/Food+Security+Statistics+2025+EN+%281%29.xlsx/09aece73-40dc-2238-ca72-985195f0f05f": {
 "at": "2026-12-14",
 "path": "raw/history/gastat_pub/food_security/2026-12-14/Food Security Statistics 2025 EN (1).xlsx",
@@ -981,6 +988,20 @@
 "size": 505614,
 "status": "downloaded",
 "t": 1793079609673
+},
+"/documents/20117/2435281/Oil+and+Gas+Statistics+2020+EN.xlsx/996dd9fd-c9f4-8377-e3d1-593fc79136db": {
+"at": "2026-12-17",
+"path": "raw/history/gastat_pub/arch_oil_and_gas/2026-12-17/Oil and Gas Statistics 2020 EN.xlsx",
+"size": 367790,
+"status": "downloaded",
+"t": 1797504440169
+},
+"/documents/20117/2435281/Oil+and+Gas+Statistics+2021+EN.xlsx/23f6b60d-51b8-4275-f286-f09c90030d86": {
+"at": "2026-12-17",
+"path": "raw/history/gastat_pub/arch_oil_and_gas/2026-12-17/Oil and Gas Statistics 2021 EN.xlsx",
+"size": 160940,
+"status": "downloaded",
+"t": 1797504675123
 },
 "/documents/20117/2435281/Railway+Transport+Statistics+Publication+Tables+2025-EN+%281%29.xlsx/eb256a29-1ec4-9b4b-3000-fa73831f7c85": {
 "at": "2026-10-19",
@@ -1083,16 +1104,6 @@
 "last_discover": "2026-12-16",
 "normalize_pending": [],
 "runs": [
-{
-"added": 3,
-"date": "2026-11-16",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 1.1,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 0,
 "date": "2026-11-17",
@@ -1380,6 +1391,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 3,
+"date": "2026-12-17",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.7,
 "mode": "update",
 "skipped_size": 0
 }
