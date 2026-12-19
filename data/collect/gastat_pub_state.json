@@ -1106,16 +1106,6 @@
 "runs": [
 {
 "added": 0,
-"date": "2026-11-18",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
-{
-"added": 0,
 "date": "2026-11-19",
 "failed": 0,
 "full_discover": false,
@@ -1397,6 +1387,16 @@
 {
 "added": 0,
 "date": "2026-12-18",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 0,
+"date": "2026-12-19",
 "failed": 0,
 "full_discover": false,
 "listing_failures": 0,
