@@ -745,6 +745,13 @@
 "status": "downloaded",
 "t": 1789642794326
 },
+"/documents/20117/2435267/STS+Oct+2026+%281%29.xlsx/bcfbdbba-777b-243e-d605-a9e340cf37fb": {
+"at": "2026-12-20",
+"path": "raw/history/gastat_pub/short_term_business_indicators/2026-12-20/STS Oct 2026 (1).xlsx",
+"size": 409561,
+"status": "downloaded",
+"t": 1797742229836
+},
 "/documents/20117/2435267/STS+Sep+2026+%281%29.xlsx/f701c4e3-1aee-5840-e2c1-bca72f611d75": {
 "at": "2026-11-22",
 "path": "raw/history/gastat_pub/short_term_business_indicators/2026-11-22/STS Sep 2026 (1).xlsx",
@@ -1106,16 +1113,6 @@
 "runs": [
 {
 "added": 0,
-"date": "2026-11-19",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.0,
-"mode": "update",
-"skipped_size": 0
-},
-{
-"added": 0,
 "date": "2026-11-20",
 "failed": 0,
 "full_discover": false,
@@ -1401,6 +1398,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 1,
+"date": "2026-12-20",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.4,
 "mode": "update",
 "skipped_size": 0
 }
