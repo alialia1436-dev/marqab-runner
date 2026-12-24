@@ -589,12 +589,26 @@
 "status": "downloaded",
 "t": 1792953944026
 },
+"/documents/20117/2435267/ITR_Oct2026+%281%29.xlsx/2ce825db-c4b8-7fd3-f501-3edfa8bac663": {
+"at": "2026-12-24",
+"path": "raw/history/gastat_pub/international_trade_for_goods/2026-12-24/ITR_Oct2026 (1).xlsx",
+"size": 244,
+"status": "downloaded",
+"t": 1798090476451
+},
 "/documents/20117/2435267/ITR_Sep2026+%281%29.xlsx/07c720b6-eeac-d5d8-0ade-398251014e53": {
 "at": "2026-11-25",
 "path": "raw/history/gastat_pub/international_trade_for_goods/2026-11-25/ITR_Sep2026 (1).xlsx",
 "size": 2254985,
 "status": "downloaded",
 "t": 1795537636952
+},
+"/documents/20117/2435267/ITR_non-oil_Nov2026+%281%29.xlsx/09a9b32f-8b06-e0be-fc71-447e416eda3a": {
+"at": "2026-12-24",
+"path": "raw/history/gastat_pub/international_trade_for_goods/2026-12-24/ITR_non-oil_Nov2026 (1).xlsx",
+"size": 515145,
+"status": "downloaded",
+"t": 1798090697905
 },
 "/documents/20117/2435267/ITR_non-oil_Oct2026+%281%29.xlsx/341e77c3-00d2-acba-76d8-add1aa152268": {
 "at": "2026-11-25",
@@ -1115,19 +1129,9 @@
 "tries": 1
 }
 },
-"last_discover": "2026-12-16",
+"last_discover": "2026-12-24",
 "normalize_pending": [],
 "runs": [
-{
-"added": 2,
-"date": "2026-11-22",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.9,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 1,
 "date": "2026-11-23",
@@ -1415,6 +1419,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.2,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 2,
+"date": "2026-12-24",
+"failed": 0,
+"full_discover": true,
+"listing_failures": 0,
+"mb": 0.5,
 "mode": "update",
 "skipped_size": 0
 }
