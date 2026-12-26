@@ -975,6 +975,13 @@
 "status": "downloaded",
 "t": 1795433701099
 },
+"/documents/20117/2435281/Electrical+Energy+Statistics+2025-EN+%281%29.xlsx/c046dc29-7b6c-7474-e371-f1940a9eb826": {
+"at": "2026-12-26",
+"path": "raw/history/gastat_pub/electrical_energy/2026-12-26/Electrical Energy Statistics 2025-EN (1).xlsx",
+"size": 244,
+"status": "downloaded",
+"t": 1798090909468
+},
 "/documents/20117/2435281/Energy+Efficiency+Statistics+2025+EN+%285%29.xlsx/1582e9e9-9f68-67ac-ba87-e08655612cfe": {
 "at": "2026-12-17",
 "path": "raw/history/gastat_pub/energy_efficiency/2026-12-17/Energy Efficiency Statistics 2025 EN (5).xlsx",
@@ -1132,16 +1139,6 @@
 "last_discover": "2026-12-24",
 "normalize_pending": [],
 "runs": [
-{
-"added": 1,
-"date": "2026-11-23",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 0.2,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 3,
 "date": "2026-11-24",
@@ -1429,6 +1426,16 @@
 "full_discover": true,
 "listing_failures": 0,
 "mb": 0.5,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 1,
+"date": "2026-12-26",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.0,
 "mode": "update",
 "skipped_size": 0
 }
