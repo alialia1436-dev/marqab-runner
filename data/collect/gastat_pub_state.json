@@ -800,6 +800,13 @@
 "status": "downloaded",
 "t": 1767072495219
 },
+"/documents/20117/2435267/Small+and+Medium+Enterprises+Statistics+2025+%281%29.xlsx/47a9293e-ce08-7998-9df5-bbfbbb5d097e": {
+"at": "2026-12-29",
+"path": "raw/history/gastat_pub/sme_statistics/2026-12-29/Small and Medium Enterprises Statistics 2025 (1).xlsx",
+"size": 330058,
+"status": "downloaded",
+"t": 1798435987091
+},
 "/documents/20117/2435267/Small_and_Medium_Enterprises_Statistics_2024_%281%29.xlsx_fixed_10243456/9983f9f4-b362-062f-78e5-35e3924361ef": {
 "at": "2026-09-29",
 "path": "raw/history/gastat_pub/sme_statistics/2026-09-29/Small_and_Medium_Enterprises_Statistics_2024_(1).xlsx",
@@ -989,6 +996,13 @@
 "status": "downloaded",
 "t": 1797484125867
 },
+"/documents/20117/2435281/Environment+Statistics+2025+-+EN+%281%29.xlsx/0ad392bb-5702-00b0-6088-eefa9fbf43df": {
+"at": "2026-12-29",
+"path": "raw/history/gastat_pub/environmental/2026-12-29/Environment Statistics 2025 - EN (1).xlsx",
+"size": 1216374,
+"status": "downloaded",
+"t": 1798439508675
+},
 "/documents/20117/2435281/Food+Security+Statistics+2025+EN+%281%29.xlsx/09aece73-40dc-2238-ca72-985195f0f05f": {
 "at": "2026-12-14",
 "path": "raw/history/gastat_pub/food_security/2026-12-14/Food Security Statistics 2025 EN (1).xlsx",
@@ -1139,16 +1153,6 @@
 "last_discover": "2026-12-24",
 "normalize_pending": [],
 "runs": [
-{
-"added": 3,
-"date": "2026-11-24",
-"failed": 0,
-"full_discover": true,
-"listing_failures": 0,
-"mb": 0.9,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 2,
 "date": "2026-11-25",
@@ -1436,6 +1440,16 @@
 "full_discover": false,
 "listing_failures": 0,
 "mb": 0.0,
+"mode": "update",
+"skipped_size": 0
+},
+{
+"added": 2,
+"date": "2026-12-29",
+"failed": 0,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 1.5,
 "mode": "update",
 "skipped_size": 0
 }
