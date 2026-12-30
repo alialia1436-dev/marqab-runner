@@ -631,6 +631,20 @@
 "status": "downloaded",
 "t": 1790656174702
 },
+"/documents/20117/2435267/ITS_Q3_2026+%282%29.xlsx/79c2df86-3187-46de-292b-4c21e63d85a1": {
+"at": "2026-12-30",
+"path": "raw/history/gastat_pub/international_trade_services/2026-12-30/ITS_Q3_2026 (2).xlsx",
+"size": 244,
+"status": "downloaded",
+"t": 1798606759775
+},
+"/documents/20117/2435267/Information+and+communications+activities++2025+%281%29.xlsx/036eca45-d193-9fe9-a124-adde3197cff5": {
+"at": "2026-12-30",
+"path": "raw/history/gastat_pub/structural_business/2026-12-30/Information and communications activities  2025 (1).xlsx",
+"size": 244,
+"status": "downloaded",
+"t": 1798605887165
+},
 "/documents/20117/2435267/International+Trade+in+Services+%282%29.xlsx/9954a7c0-d282-c4f0-6eda-acc679de29ad": {
 "at": "2026-10-29",
 "size": 340631,
@@ -698,6 +712,13 @@
 "size": 189180,
 "status": "downloaded",
 "t": 1796207821125
+},
+"/documents/20117/2435267/Other+Specialized+Service+Activities+during++2025+%281%29.xlsx/5cec5067-8dc0-fe87-4857-9c38ecbb8626": {
+"at": "2026-12-30",
+"path": "raw/history/gastat_pub/structural_business/2026-12-30/Other Specialized Service Activities during  2025 (1).xlsx",
+"size": 244,
+"status": "downloaded",
+"t": 1798606491546
 },
 "/documents/20117/2435267/PPI+Aug+2026+AR-EN.xlsx/e182ab2c-ae51-d97f-4cee-dcf2fc22713f": {
 "at": "2026-10-16",
@@ -853,11 +874,32 @@
 "status": "downloaded",
 "t": 1795516274279
 },
+"/documents/20117/2435267/industrial+activities+during+2025+%281%29.xlsx/eeb0ce51-0a52-bb78-103a-e4954d7f321e": {
+"at": "2026-12-30",
+"path": "raw/history/gastat_pub/structural_business/2026-12-30/industrial activities during 2025 (1).xlsx",
+"size": 244,
+"status": "downloaded",
+"t": 1798606212043
+},
 "/documents/20117/2435267/services_activities_during_2024_%281%29.xlsx_fixed_10243666/267f84ab-a00f-0abd-2323-95b822675571": {
 "at": "2026-09-29",
 "path": "raw/history/gastat_pub/structural_business/2026-09-29/services_activities_during_2024_(1).xlsx",
 "status": "downloaded",
 "t": 1766946232996
+},
+"/documents/20117/2435267/transportation+and+storage+activities+during+2025+%281%29.xlsx/56a66fbf-ee80-b3d7-1edc-c4207c7f0530": {
+"at": "2026-12-30",
+"path": "raw/history/gastat_pub/structural_business/2026-12-30/transportation and storage activities during 2025 (1).xlsx",
+"size": 205821,
+"status": "downloaded",
+"t": 1798605624040
+},
+"/documents/20117/2435267/wholesale+and+retail+trade+activities+2025+%281%29.xlsx/c0181c00-ca26-4080-0faa-6f8218f85830": {
+"at": "2026-12-30",
+"path": "raw/history/gastat_pub/structural_business/2026-12-30/wholesale and retail trade activities 2025 (1).xlsx",
+"size": 244,
+"status": "downloaded",
+"t": 1798605281420
 },
 "/documents/20117/2435267/wholesale_and_ratail_trad_activities_2024_%281%29.xlsx_fixed_10243785/7ac82c63-8b69-0a5a-771c-5e30425fe5fe": {
 "at": "2026-09-29",
@@ -1143,7 +1185,7 @@
 "t": 1796792312990
 },
 "https://tableau.stats.gov.sa/views/TA12-PopulationbyGenderbyRegionGovernorateCityandNationality_17298111314390/PopulationbyGenderbyRegionGovernorateCityandNationalityCSV.csv": {
-"at": "2026-11-30",
+"at": "2026-12-30",
 "error": "https://tableau.stats.gov.sa/views/TA12-PopulationbyGenderbyRegionGovernorateCityandNationality_17298111314390/PopulationbyGenderbyRegionGovernorateCityandNationalityCSV.csv: Remote end closed connect",
 "status": "failed",
 "t": 0,
@@ -1153,16 +1195,6 @@
 "last_discover": "2026-12-24",
 "normalize_pending": [],
 "runs": [
-{
-"added": 2,
-"date": "2026-11-25",
-"failed": 0,
-"full_discover": false,
-"listing_failures": 0,
-"mb": 2.7,
-"mode": "update",
-"skipped_size": 0
-},
 {
 "added": 0,
 "date": "2026-11-26",
@@ -1452,6 +1484,16 @@
 "mb": 1.5,
 "mode": "update",
 "skipped_size": 0
+},
+{
+"added": 6,
+"date": "2026-12-30",
+"failed": 1,
+"full_discover": false,
+"listing_failures": 0,
+"mb": 0.2,
+"mode": "update",
+"skipped_size": 0
 }
 ],
 "size_sample": {
@@ -1473,7 +1515,7 @@
 },
 "tableau": {
 "census2022_population_city": {
-"last_fetch": "2026-11-30"
+"last_fetch": "2026-12-30"
 }
 }
 }
