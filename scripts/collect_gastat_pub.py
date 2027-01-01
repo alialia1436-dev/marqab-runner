@@ -374,6 +374,29 @@ def append_skip(r, size, reason):
         w.writerow([TODAY, r["key"], r["slug"], size or "", reason, r["url"]])
 
 
+SIG = {"xlsx": (b"PK",), "xlsm": (b"PK",), "xls": (b"\xd0\xcf", b"PK"), "pdf": (b"%PDF",), "zip": (b"PK",)}
+
+
+def file_ok(path):
+    """هل الملف فعلًا من نوعه؟ الموقع يرد أحيانًا بصفحة «Request Rejected» (HTTP 200) بدل الملف (1 يناير 2027)."""
+    sig = SIG.get(path.rsplit(".", 1)[-1].lower())
+    with open(path, "rb") as fh: head = fh.read(600)
+    return head.startswith(sig) if sig else b"<title>Request Rejected</title>" not in head
+
+
+class Rejected(RuntimeError): pass
+
+
+def drop_rejected(fn):
+    """يزيل صفحة رفض محفوظة باسم ملف، وسطرها في manifest وpublished_on، حتى يُسجَّل الملف الصحيح مكانها."""
+    os.remove(fn)
+    for p in ("raw/history/manifest.csv", PUBLOG):
+        if not os.path.exists(p): continue
+        rows = open(p, encoding="utf-8", newline="").read().splitlines(True)
+        keep = [x for x in rows if next(csv.reader([x]), [""])[0] != fn]
+        if len(keep) != len(rows): open(p, "w", encoding="utf-8", newline="").write("".join(keep))
+
+
 def fetch_file(r, st, folder_date, args, summ):
     """ينزّل ملفًا واحدًا ويسجّله. يعيد True إن أُضيف ملف جديد للخام."""
     k = r["key"]; f = st["files"].setdefault(k, {})
@@ -381,6 +404,8 @@ def fetch_file(r, st, folder_date, args, summ):
     if size and size > MAX_BYTES:
         f.update(status="skipped_size", t=int(r["stamp"]), size=size, at=TODAY); append_skip(r, size, ">50MB")
         summ["skipped_size"].append(f"{r['slug']}/{fname(r['url'])} ({size / 1e6:.0f} MB)"); return False
+    old = f.get("path")
+    if old and os.path.exists(old) and not file_ok(old): drop_rejected(old)
     od = f"{RAW}/{r['slug']}/{folder_date}"; os.makedirs(od, exist_ok=True)
     name = fname(r["url"]); fn = f"{od}/{name}"
     if os.path.exists(fn):
@@ -388,8 +413,11 @@ def fetch_file(r, st, folder_date, args, summ):
         fn = f"{od}/{stem or name}__{k.rstrip('/').split('/')[-1][:8]}{dot}{ext if stem else ''}"
     try:
         n = download(r["url"], fn, args.delay)
+        if n >= 0 and not file_ok(fn):
+            os.remove(fn); raise Rejected("الموقع رد بصفحة رفض بدل الملف")
     except Exception as e:
-        f.update(status="failed", t=int(r["stamp"]), tries=f.get("tries", 0) + 1, at=TODAY, error=str(e)[:200])
+        # الرفض مؤقت: لا يُحسب من المحاولات الثلاث، فيُعاد الملف كل يوم حتى يصل
+        f.update(status="failed", t=int(r["stamp"]), tries=f.get("tries", 0) + (not isinstance(e, Rejected)), at=TODAY, error=str(e)[:200])
         summ["failed"].append(f"{r['slug']}/{name}: {str(e)[:120]}")
         try: os.rmdir(od)
         except OSError: pass
@@ -425,6 +453,7 @@ def fetch_file(r, st, folder_date, args, summ):
 
 def pending(r, st):
     f = st["files"].get(r["key"], {})
+    if f.get("status") == "downloaded" and f.get("path") and os.path.exists(f["path"]) and not file_ok(f["path"]): return True
     if f.get("status") in ("downloaded", "dup", "skipped_size") and int(f.get("t", 0)) == int(r["stamp"] or 0): return False
     if f.get("status") == "failed" and f.get("tries", 0) >= 3 and int(f.get("t", 0)) == int(r["stamp"] or 0): return False
     return True
